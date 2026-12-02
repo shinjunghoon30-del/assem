@@ -1,4 +1,4 @@
-# 3.10 Programming Exercises.txt
+# 3.10 Programming Exercises
 
 ## 1. Integer Expression Calculation
 
